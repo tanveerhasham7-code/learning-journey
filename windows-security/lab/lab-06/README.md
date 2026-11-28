@@ -91,10 +91,6 @@ The following screenshots were uploaded to `windows-security/lab/screenshort/lab
 
 ![Lab 06 screenshot 5](../screenshort/lab-06/Screenshot%202026-11-28%20213701.png)
 
-### Screenshot 6 — Additional terminal evidence
-
-![Lab 06 screenshot 6](../screenshort/lab-06/Screenshot%202026-11-28%20213320.png)
-
 ## Security and privacy notes
 
 Network configuration output can expose private or public IP addresses, MAC addresses, DNS servers, hostnames and network details. Review screenshots before sharing them publicly and blur identifying information where appropriate. Do not publish credentials, VPN details or sensitive organizational network information.
