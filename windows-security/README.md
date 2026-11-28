@@ -14,7 +14,7 @@ A cybersecurity-focused notebook for Windows administration, endpoint defense, i
 - Apply and verify a safe Windows hardening baseline.
 
 ## Recommended lab setup
-Use a Windows 10/11 virtual machine with snapshots. For advanced Active Directory practice, add a separate Windows Server Evaluation VM and a Windows client on an isolated internal/host-only virtual network. Do not expose a lab domain controller to the public internet. Feature availability differs by Windows edition; check your version before each exercise.
+Use a Windows 10/11 virtual machine with snapshots. For advanced Active Directory practice, add a separate Windows Server Evaluation VM and a Windows client on an isolated internal/host-only virtual network.
 
 ## Study chapters
 1. [Windows fundamentals](01-windows-fundamentals.md)
@@ -39,16 +39,16 @@ Use a Windows 10/11 virtual machine with snapshots. For advanced Active Director
 ## Completed practical labs
 
 - [x] [Lab 01 — Windows System Baseline](lab/lab-01/README.md) — Performed system inventory using `winver`, CMD and PowerShell, with practical screenshots embedded in the report.
-- [x] [Lab 02 — Local Accounts and Groups](lab/lab-02/README.md) — Reviewed local users and groups, checked Administrators membership, created and verified a temporary standard account, and ran cleanup; eight screenshots are embedded in the report.
-- [x] [Lab 03 — User Account Control (UAC) and Windows Privilege Checks](lab/lab-03/README.md) — Reviewed UAC settings and registry values, inspected local group membership, compared elevated and standard PowerShell behavior, and verified the Windows build; four screenshots are embedded in the report.
-- [x] [Lab 04 — Windows Defender Firewall Inspection](lab/lab-04/README.md) — Inspected firewall profiles, enabled inbound rule actions, logging configuration and the firewall service using read-only PowerShell commands; three screenshots are embedded in the report.
-- [ ]  [Lab 05 — Processes and Services](lab/lab-05/README.md) — Enumerated processes and services, reviewed three selected Windows services and their purpose, state and startup type, and checked the running-services count; three screenshots are embedded in the report.
+- [x] [Lab 02 — Local Accounts and Groups](lab/lab-02/README.md) — Reviewed local users and groups, checked Administrators membership, created and verified a temporary standard account, and ran controlled privilege checks.
+- [x] [Lab 03 — User Account Control (UAC) and Windows Privilege Checks](lab/lab-03/README.md) — Reviewed UAC settings and registry values, inspected local group membership, compared elevated and standard sessions, and documented the privilege boundary.
+- [x] [Lab 04 — Windows Defender Firewall Inspection](lab/lab-04/README.md) — Inspected firewall profiles, enabled inbound rule actions, logging configuration and the firewall service using read-only commands, with screenshots recorded in the report.
+- [x] [Lab 05 — Processes and Services](lab/lab-05/README.md) — Enumerated processes and services, reviewed three selected Windows services and their purpose, state and startup type, and checked the number of running services using PowerShell, with screenshots embedded in the report.
 
 ## Evidence folders
-Save sanitized screenshots in windows-security/evidence/lab-01-system-baseline, lab-02-accounts, lab-03-permissions, lab-04-powershell, lab-05-logging, lab-06-firewall, lab-07-defender and so on. Never upload passwords, hashes, recovery keys, tokens, private keys, sensitive logs or identifying personal data.
+Save sanitized screenshots in windows-security/evidence/lab-01-system-baseline, lab-02-accounts, lab-03-permissions, lab-04-powershell, lab-05-logging, lab-06-firewall, lab-07-defender and so on. Never include passwords, personal data or licence keys.
 
 ## Final project
-Build a Windows endpoint security baseline report containing system inventory, account review, NTFS test, network configuration, firewall and Defender status, event-log review, hardening checklist, evidence and recommendations.
+Build a Windows endpoint security baseline report containing system inventory, account review, NTFS test, network configuration, firewall and Defender status, event-log review, hardening checklist, evidence and a remediation plan.
 
 ## Progress
 - [ ] Study the chapters
