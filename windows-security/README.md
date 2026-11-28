@@ -44,6 +44,7 @@ Use a Windows 10/11 virtual machine with snapshots. For advanced Active Director
 - [x] [Lab 04 — Windows Defender Firewall Inspection](lab/lab-04/README.md) — Inspected firewall profiles, enabled inbound rule actions, logging configuration and the firewall service using read-only commands, with screenshots recorded in the report.
 - [x] [Lab 05 — Processes and Services](lab/lab-05/README.md) — Enumerated processes and services, reviewed three selected Windows services and their purpose, state and startup type, and checked the number of running services using PowerShell, with screenshots embedded in the report.
 - [x] [Lab 06 — Network Configuration](lab/lab-06/README.md) — Inspected adapter/IP configuration and DNS client settings, performed a DNS lookup and tested TCP connectivity to HTTPS port 443 using PowerShell, with screenshots embedded in the report.
+- [x] [Lab 07 — Event Viewer and Windows Event Logs](lab/lab-07/README.md) — Reviewed System, Application and Security logs in Event Viewer, queried recent events with PowerShell and prepared a basic event timeline, with screenshots embedded in the report.
 
 ## Evidence folders
 Save sanitized screenshots in windows-security/evidence/lab-01-system-baseline, lab-02-accounts, lab-03-permissions, lab-04-powershell, lab-05-logging, lab-06-firewall, lab-07-defender and so on. Never include passwords, personal data or licence keys.
