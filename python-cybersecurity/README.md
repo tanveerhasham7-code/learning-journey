@@ -37,6 +37,10 @@ A defensive Python notebook for cybersecurity students, covering programming fou
 20. [Checklist and resources](20-resources.md)
 21. [Lab report template](LAB-REPORT-TEMPLATE.md)
 
+## Practical lab reports
+
+- [Lab 01 — Python Setup](labs/lab-01/README.md) — Python 3.14.2, PyCharm project, isolated `.venv`, pip verification, successful `hello.py` execution, and linked screenshots.
+
 ## Safe lab rules
 Use your own computer or disposable VM. Network exercises must target localhost, your own lab VMs or systems for which you have explicit permission. Use synthetic logs and test files. Do not scan public ranges, brute-force accounts, deploy malware, bypass access controls or collect other people's data.
 
