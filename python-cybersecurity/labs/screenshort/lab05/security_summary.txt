@@ -1,0 +1,5 @@
+SECURITY LOG SUMMARY
+====================
+Total log records: 5
+Successful logins: 2
+Failed logins: 3
