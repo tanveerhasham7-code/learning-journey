@@ -52,7 +52,7 @@ A real SOC investigation would correlate timestamps, source IP addresses, device
 ## Evidence
 The screenshot below was found in the Lab 03 evidence folder. The Python script is also stored alongside the evidence.
 
-![Lab 03 — Event Counters execution](../screenshort/lab-03/Screenshot%202026-12-03%20070158.png)
+![Lab 03 — Event Counters execution](https://raw.githubusercontent.com/tanveerhasham7-code/learning-journey/main/python-cybersecurity/labs/screenshort/lab-03/Screenshot%202026-12-03%20070158.png)
 
 - [View Lab 03 screenshot folder](../screenshort/lab-03/)
 - [View the Python script](../screenshort/lab-03/lab03_event_counters.py)
