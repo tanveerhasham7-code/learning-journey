@@ -44,6 +44,7 @@ A defensive Python notebook for cybersecurity students, covering programming fou
 - [Lab 03 — Event Counters](labs/lab-03/README.md) — counts synthetic successful and failed logins, summarizes events by username, and documents why counts alone do not prove an attack; screenshot and script linked.
 - [Lab 04 — Functions and Modules](labs/lab-04/README.md) — practices reusable functions, parameters, return values, and Python's `random` and `datetime` modules using synthetic login examples; screenshot embedded in the report.
 - [Lab 05 — File Handling](labs/lab-05/README.md) — reads synthetic security logs, handles missing-file errors, counts successful and failed logins, and writes a separate summary report; three screenshots embedded in the report.
+- [Lab 06 — SHA-256 File Integrity](labs/lab-06/README.md) — calculates SHA-256 hashes, compares the original and modified file hashes, and documents the integrity verification with three embedded screenshots.
 
 ## Safe lab rules
 Use your own computer or disposable VM. Network exercises must target localhost, your own lab VMs or systems for which you have explicit permission. Use synthetic logs and test files. Do not scan public ranges, brute-force accounts, deploy malware, bypass access controls or collect other people's data.
