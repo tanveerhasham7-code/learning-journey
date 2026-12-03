@@ -50,11 +50,10 @@ A high number of failed logins for an account can be suspicious and may justify 
 A real SOC investigation would correlate timestamps, source IP addresses, device and location context, authentication outcomes, surrounding activity, and relevant identity-provider or endpoint logs. The records in this lab are synthetic and contain no real user or production data.
 
 ## Evidence
-The screenshot below was found in the Lab 03 evidence folder. The Python script is also stored alongside the evidence.
+The screenshot below is embedded directly from the uploaded Lab 03 evidence. The Python script is also stored alongside the evidence.
 
-![Lab 03 — Event Counters execution](https://raw.githubusercontent.com/tanveerhasham7-code/learning-journey/main/python-cybersecurity/labs/screenshort/lab-03/Screenshot%202026-12-03%20070158.png)
+![Lab 03 — Event Counters execution](https://raw.githubusercontent.com/tanveerhasham7-code/learning-journey/main/python-cybersecurity/labs/screenshort/lab-03/Screenshot%202026-12-03%20070936.png)
 
-- [View Lab 03 screenshot folder](../screenshort/lab-03/)
 - [View the Python script](../screenshort/lab-03/lab03_event_counters.py)
 
 ## Learning outcome
