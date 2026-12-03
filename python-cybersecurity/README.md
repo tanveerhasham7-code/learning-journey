@@ -42,6 +42,7 @@ A defensive Python notebook for cybersecurity students, covering programming fou
 - [Lab 01 — Python Setup](labs/lab-01/README.md) — Python 3.14.2, PyCharm project, isolated `.venv`, pip verification, successful `hello.py` execution, and linked screenshots.
 - [Lab 02 — Input Validation](labs/lab-02/README.md) — validates numeric port input and rejects letters, negative values, zero and values above 65535; six test cases completed with linked screenshot evidence.
 - [Lab 03 — Event Counters](labs/lab-03/README.md) — counts synthetic successful and failed logins, summarizes events by username, and documents why counts alone do not prove an attack; screenshot and script linked.
+- [Lab 04 — Functions and Modules](labs/lab-04/README.md) — practices reusable functions, parameters, return values, and Python's `random` and `datetime` modules using synthetic login examples; screenshot embedded in the report.
 
 ## Safe lab rules
 Use your own computer or disposable VM. Network exercises must target localhost, your own lab VMs or systems for which you have explicit permission. Use synthetic logs and test files. Do not scan public ranges, brute-force accounts, deploy malware, bypass access controls or collect other people's data.
