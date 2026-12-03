@@ -61,10 +61,26 @@ All six test cases were run by the learner and reported as completed. The output
 - **Original evidence preserved:** No screenshot evidence for Lab 02 was provided or linked at the time this report was published.
 
 ## Evidence
-- **Code file:** `lab02_input_validation.py` in the learner's local PyCharm project.
-- **Screenshot/output filename:** Not uploaded or recorded for this lab at publication time.
-- **What it demonstrates:** The learner ran the valid and invalid boundary test cases listed above.
-- **Sanitized:** Yes; only non-sensitive test values are documented.
+
+The learner uploaded six screenshots to the Lab 02 evidence folder. They are linked below so the code and test-run evidence can be reviewed alongside this report.
+
+### Screenshots
+
+![Lab 02 evidence 1](../screenshort/lab-02/Screenshot%202026-12-02%20172239.png)
+
+![Lab 02 evidence 2](../screenshort/lab-02/Screenshot%202026-12-02%20172324.png)
+
+![Lab 02 evidence 3](../screenshort/lab-02/Screenshot%202026-12-02%20172419.png)
+
+![Lab 02 evidence 4](../screenshort/lab-02/Screenshot%202026-12-02%20172544.png)
+
+![Lab 02 evidence 5](../screenshort/lab-02/Screenshot%202026-12-02%20172638.png)
+
+![Lab 02 evidence 6](../screenshort/lab-02/Screenshot%202026-12-02%20172731.png)
+
+- **Evidence folder:** [Lab 02 screenshots](../screenshort/lab-02/)
+- **What it demonstrates:** The learner's program and input-validation test runs.
+- **Sanitized:** Review screenshots before any future public sharing to ensure no unrelated personal information is visible.
 
 ## Limitations and false positives
 - `str.isdigit()` accepts digit characters only; it rejects a leading minus sign and also rejects decimal notation and input containing spaces.
@@ -81,7 +97,7 @@ This lab demonstrated how to validate user input before converting it to an inte
 - [x] Planned
 - [x] Performed
 - [x] Tested
-- [ ] Evidence captured
+- [x] Evidence captured
 - [x] Reviewed
 - [x] Published
 
