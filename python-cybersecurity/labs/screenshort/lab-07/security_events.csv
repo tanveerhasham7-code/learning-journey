@@ -1,0 +1,7 @@
+timestamp,username,event,status
+2026-12-03 08:00:00,ali,login,success
+2026-12-03 08:01:00,ahmad,login,failed
+2026-12-03 08:02:00,sara,login,success
+2026-12-03 08:03:00,ali,login,failed
+2026-12-03 08:04:00,ahmad,login,failed
+2026-12-03 08:05:00,sara,login,success
